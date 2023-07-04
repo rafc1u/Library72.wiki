@@ -3,6 +3,7 @@ Sample of simple REST API for Library done in .NET 6
 ## Startup
 Just download the code. Setup connection string in [Library72/appsettings.json](https://github.com/rafc1u/Library72/blob/main/Library72/appsettings.json) and run. 
 Application will start together with Swagger [https://localhost:7025/swagger/index.html](https://localhost:7025/swagger/index.html) as presented below. (Port is set in [Library72/Properties/launchSettings.json](https://github.com/rafc1u/Library72/blob/main/Library72/Properties/launchSettings.json))
+
 API requests are available in source code in [/PostmanCollection](https://github.com/rafc1u/Library72/tree/main/PostmanCollection) folder.
 They might be useful especially for /api/search endpoint this one was implemented as [OData](https://learn.microsoft.com/en-us/odata/webapi-8/overview) endpoint
 
