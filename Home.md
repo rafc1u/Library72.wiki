@@ -6,12 +6,15 @@ They might be useful especially for /api/search endpoint this one was implemente
 
 ![image](https://github.com/rafc1u/Library72/assets/8280926/889d7551-30cd-4a25-a187-f197c2015613)
 
-## Assumptions
-I made an assumption that records in BooksTaken should have unique BookId. I expects that if book get returned to library then records is deleted.
-
 ## Key points
-App has been created using Onion Architecture.
+App has been created using Onion Architecture with Queries and Commands seperated to allow intruducing potential read changes in easy way.
 MediatR was used to keep API layer thin and simple.
 OData endpoint might be found controversial as it requires EF and exposing IQueryable however it speeds up development of this kind of feature and can be found useful in some scenarios. 
 
+## Assumptions
+I made an assumption that records in BooksTaken should have unique BookId. I expects that if book get returned to library then records is deleted.
 
+## Potential pefromance issues
+If tested using milions of record then 
+* search critera should be reconsidered (missing indexes on filterd columns together with using contains vs starts)
+* missing indexes in BooksTaken table on BookId column
